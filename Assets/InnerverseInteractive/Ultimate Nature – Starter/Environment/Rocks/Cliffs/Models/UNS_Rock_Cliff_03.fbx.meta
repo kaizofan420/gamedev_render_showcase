@@ -1,7 +1,14 @@
 fileFormatVersion: 2
 guid: 2fdcdf62eef546646a69ae9ead49b843
+AssetOrigin:
+  serializedVersion: 1
+  productId: 176906
+  packageName: "Ultimate Nature \u2013 Starter"
+  packageVersion: 1.3.0
+  assetPath: "Assets/InnerverseInteractive/Ultimate Nature \u2013 Starter/Environment/Rocks/Cliffs/Models/UNS_Rock_Cliff_03.fbx"
+  uploadId: 964150
 ModelImporter:
-  serializedVersion: 24501
+  serializedVersion: 24600
   internalIDToNameTable: []
   externalObjects: {}
   materials:
@@ -43,6 +50,8 @@ ModelImporter:
     addColliders: 0
     useSRGBMaterialColor: 1
     sortHierarchyByName: 1
+    preBakeConvexCollisionMesh: 0
+    preBakeTriangleCollisionMesh: 1
     importPhysicalCameras: 1
     importVisibility: 1
     importBlendShapes: 1
@@ -116,10 +125,3 @@ ModelImporter:
   userData: 
   assetBundleName: 
   assetBundleVariant: 
-AssetOrigin:
-  serializedVersion: 1
-  productId: 176906
-  packageName: "Ultimate Nature \u2013 Starter"
-  packageVersion: 1.3.0
-  assetPath: "Assets/InnerverseInteractive/Ultimate Nature \u2013 Starter/Environment/Rocks/Cliffs/Models/UNS_Rock_Cliff_03.fbx"
-  uploadId: 964150
